@@ -1,19 +1,29 @@
-# a park visit by child according to condition 3 feet long and min 12 age
-
-
-height=int(input("what is ur height"));
-print("height", height);
+# a child book a ride in park
+height=int(input("enter ur height in meter"));
+age=int(input("enter ur age "));
+bill=0;
 if(height>=3):
-    print("u r eligible for ride");
-    age=int(input("what is ur age"));
-    print("age",age);
-    if(age<=12):
-     print("250 rp");
-    elif(age<=18):
-      print("pay 500")
+    print("go for ride height wise ");
+    if(age<12):
+        bill=100;
+        print("pay 100");
+    elif(age<18):
+        bill=150;
+        print("pay 150");
+    elif(age<22):
+        bill=200;
+        print("pay 200");
+        print("u want a photo or not for yes press 'y' otherwise 'n'");
+        ch=input("enter ur choice for ride");
+        if(ch=='y'):
+           print("pay 50 more rp");
+           bill=bill+50;
+           print("total bill",bill);
     else:
-      print("1000 rp");
-else:
-  print("no need to come")
+        print("not eligible for ride");
+        
 
-  
+
+
+else:
+    print("not eligible for ride");
